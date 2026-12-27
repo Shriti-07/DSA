@@ -33,6 +33,7 @@ Solving dsa questions.
 | [0162-find-peak-element](https://github.com/Shriti-07/DSA/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Shriti-07/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Shriti-07/DSA/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Shriti-07/DSA/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Shriti-07/DSA/tree/master/0217-contains-duplicate) |
 | [0260-single-number-iii](https://github.com/Shriti-07/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Shriti-07/DSA/tree/master/0268-missing-number) |
@@ -94,6 +95,7 @@ Solving dsa questions.
 | [0070-climbing-stairs](https://github.com/Shriti-07/DSA/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shriti-07/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Shriti-07/DSA/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Shriti-07/DSA/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Shriti-07/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Shriti-07/DSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Shriti-07/DSA/tree/master/0268-missing-number) |
@@ -335,6 +337,7 @@ Solving dsa questions.
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Shriti-07/DSA/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Shriti-07/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shriti-07/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Greedy
@@ -366,6 +369,7 @@ Solving dsa questions.
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Shriti-07/DSA/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Shriti-07/DSA/tree/master/0258-add-digits) |
 ## Queue
 |  |
@@ -402,4 +406,16 @@ Solving dsa questions.
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shriti-07/DSA/tree/master/0070-climbing-stairs) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Shriti-07/DSA/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Shriti-07/DSA/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Shriti-07/DSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
